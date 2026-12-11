@@ -1,0 +1,20 @@
+{
+  "name": "obsidian-vault-pane",
+  "version": "0.1.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:drawings": "node build.mjs --drawings"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@tldraw/assets": "^5.6.0",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tldraw": "^5.6.0"
+  },
+  "private": true
+}

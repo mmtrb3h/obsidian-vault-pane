@@ -1,0 +1,26 @@
+body { margin: 0; font: 14px -apple-system, sans-serif; color: #24272c; }
+#root { height: 100dvh; display: flex; flex-direction: column; }
+header { display: flex; align-items: center; gap: 12px; padding: 8px 14px; border-bottom: 1px solid #ddd; }
+header strong { flex: 1; font-size: 13px; }
+header span { color: #555; font-size: 12px; }
+main { position: relative; min-height: 0; flex: 1; }
+.explorer { padding: clamp(16px,4vw,36px); overflow-y: auto; height: 100%; background:#fafaf9; color:#20231f; }
+.explorer nav,.actions,.explorer form { display:flex; align-items:center; flex-wrap:wrap; gap:8px; }
+.explorer nav { color:#687065; font-size:12px; }
+.explorer nav a,.back { color:inherit; text-decoration:none; }
+.explorer nav a:hover,.back:hover { text-decoration:underline; }
+.explorer h1 { font-size:clamp(20px,4vw,28px); letter-spacing:-.04em; margin:16px 0; overflow-wrap:anywhere; }
+.actions button,.explorer form button, header button { font:inherit; font-size:13px; cursor:pointer; border:1px solid #d6d9d2; border-radius:6px; background:white; color:#30382f; padding:6px 10px; }
+.explorer form { margin-top:12px; }
+.explorer form input { font:inherit; min-width:100px; flex:1; padding:7px; }
+.entries { margin-top:20px; border-top:1px solid #d7dbd4; }
+.entry { display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; padding:11px 4px; border-bottom:1px solid #e4e7e1; overflow-wrap:anywhere; }
+.entry:hover {background:#edf1ea;}
+.entry small { margin-left:auto; font-size:16px; color:#757c73; }
+.icon { width:14px; height:12px; border:1.5px solid #788574; border-radius:2px; flex:none; }
+.folder { background:#e6eddf; position:relative; height:10px; }
+.folder:before {content:'';position:absolute;top:-4px;left:0;width:6px;border-top:2px solid #788574;}
+.sheet { width:10px;height:14px;margin-inline:2px;border-color:#a5aba3; }
+.note { resize:none; flex:1; border:0; outline:0; padding:20px; line-height:1.7; font: 15px/1.7 ui-monospace,monospace; }
+.back { white-space:nowrap; }
+[role=alert] { color:#973922; }
